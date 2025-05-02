@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <img src="Screenshot_2025-05-01_123924-removebg-preview.png" alt="Tic Tac Toe" id="img">
+        <div class="main-content">
+        <div class="msg-container" id="msg-container">
+            <p id="msg">Winner</p>
+            <button id="close-msg">Close</button>
+        </div>
+        <div class="rules-button">
+            <button class="rules-btn">Rules</button>
+        </div>
+        <div class="rules-page hide" id="rules-hide">
+            <h3>Game Rules</h3>
+            <ul>
+                <li>Two players take turns using X and O.</li>
+                <li>The game is played on a 3x3 grid.</li>
+                <li>Place your symbol in any empty square.</li>
+                <li>First to align 3 symbols (horizontally, vertically, or diagonally) wins.</li>
+                <li>If all boxes are filled without a winner, the game is a draw.</li>
+            </ul>
+            <button id="closerules">Close</button>
+        </div>
+        <div class="game" id="game-board">
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+            <button class="box-button"></button>
+        </div>
+        <div class="status-bar">
+            <p id="turnindicator">It's O's Turn</p>
+            <p class="score"><strong>Score:</strong> X: <span id="x-score">0</span> | O: <span id="o-score">0</span></p>
+        </div>
+        <div class="button-group">
+            <button id="reset">Reset</button>
+            <button id="newgame">New Game</button>
+        </div>
+    </div>
+</div>
+    <script src="app.js"></script>
+</body>
+
+</html>
